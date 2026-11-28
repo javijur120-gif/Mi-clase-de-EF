@@ -1,6 +1,311 @@
 <!DOCTYPE html>
-<html>
-  <body style="font-size: 40px; padding: 40px;">
-    Hola clase
-  </body>
-</html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cuaderno">
+  <title>Cuaderno Docente</title>
+  <style>
+    :root {
+      --bg: #f2f2f7;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --subtext: #6e6e73;
+      --accent: #007aff;
+      --border: #e5e5ea;
+      --nav-bg: rgba(255, 255, 255, 0.88);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f2f2f7;
+        --subtext: #8e8e93;
+        --accent: #0a84ff;
+        --border: #2c2c2e;
+        --nav-bg: rgba(28, 28, 30, 0.88);
+      }
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: calc(80px + env(safe-area-inset-bottom));
+    }
+    header {
+      padding: 16px 20px 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .fecha-hoy {
+      font-size: 13px;
+      color: var(--subtext);
+      text-transform: capitalize;
+    }
+    .pantalla {
+      display: none;
+      padding: 12px 16px;
+      animation: fadeIn 0.18s ease;
+    }
+    .pantalla.activa {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .grid-inicio {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .tarjeta-app {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 18px 16px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    .tarjeta-app:active {
+      transform: scale(0.97);
+    }
+    .tarjeta-icono {
+      font-size: 28px;
+    }
+    .tarjeta-titulo {
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .tarjeta-desc {
+      font-size: 12px;
+      color: var(--subtext);
+    }
+    .caja {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 16px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 15px;
+      font-weight: 600;
+      width: 100%;
+      cursor: pointer;
+    }
+    .btn-secundario {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      margin-top: 8px;
+    }
+    nav.barra-inferior {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--nav-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
+      z-index: 100;
+    }
+    .nav-item {
+      background: none;
+      border: none;
+      color: var(--subtext);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 11px;
+      font-weight: 500;
+      cursor: pointer;
+      flex: 1;
+    }
+    .nav-item.activo {
+      color: var(--accent);
+    }
+    .nav-item span.ico {
+      font-size: 21px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <div class="fecha-hoy" id="fecha-actual"></div>
+      <h1 id="titulo-pantalla">Inicio</h1>
+    </div>
+  </header>
+
+  <!-- PANTALLA 1: INICIO -->
+  <section id="p-inicio" class="pantalla activa">
+    <div class="grid-inicio">
+      <div class="tarjeta-app" onclick="irA('grupos', 'Grupos')">
+        <span class="tarjeta-icono">👥</span>
+        <span class="tarjeta-titulo">Grupos</span>
+        <span class="tarjeta-desc">Lista, faltas y notas</span>
+      </div>
+      <div class="tarjeta-app" onclick="irA('roles', 'Roles')">
+        <span class="tarjeta-icono">🎭</span>
+        <span class="tarjeta-titulo">Roles</span>
+        <span class="tarjeta-desc">Cargos rotativos del aula</span>
+      </div>
+      <div class="tarjeta-app" onclick="irA('horario', 'Horario')">
+        <span class="tarjeta-icono">🗓️</span>
+        <span class="tarjeta-titulo">Horario</span>
+        <span class="tarjeta-desc">Clases y guardias</span>
+      </div>
+      <div class="tarjeta-app" onclick="irA('expulsiones', 'Expulsiones')">
+        <span class="tarjeta-icono">⚠️</span>
+        <span class="tarjeta-titulo">Expulsiones</span>
+        <span class="tarjeta-desc">Partes e incidencias</span>
+      </div>
+      <div class="tarjeta-app" onclick="irA('equipos', 'Formar equipos')">
+        <span class="tarjeta-icono">🎲</span>
+        <span class="tarjeta-titulo">Formar equipos</span>
+        <span class="tarjeta-desc">Grupos aleatorios</span>
+      </div>
+      <div class="tarjeta-app" onclick="irA('tareas', 'Mis tareas')">
+        <span class="tarjeta-icono">✅</span>
+        <span class="tarjeta-titulo">Mis tareas</span>
+        <span class="tarjeta-desc">Recordatorios personales</span>
+      </div>
+    </div>
+
+    <div class="caja" style="margin-top: 18px;">
+      <div style="font-weight: 600; margin-bottom: 6px;">🔒 Seguridad y privacidad local</div>
+      <div style="font-size: 13px; color: var(--subtext); margin-bottom: 12px;">
+        Tus datos se guardan solo en este iPhone. Exporta una copia periódicamente para evitar pérdidas.
+      </div>
+      <button class="btn" onclick="exportarDatos()">Exportar copia de seguridad</button>
+      <button class="btn btn-secundario" onclick="document.getElementById('input-importar').click()">Restaurar copia</button>
+      <input type="file" id="input-importar" accept=".json" style="display:none" onchange="importarDatos(event)">
+    </div>
+  </section>
+
+  <!-- PANTALLAS DE MÓDULOS (LISTAS PARA CONSTRUIR UNO A UNO) -->
+  <section id="p-grupos" class="pantalla">
+    <div class="caja">Aquí irá el gestor de tus cursos, pase de lista y notas.</div>
+  </section>
+
+  <section id="p-roles" class="pantalla">
+    <div class="caja">Aquí irá el asignador de roles de clase (portavoz, coordinador, material...).</div>
+  </section>
+
+  <section id="p-horario" class="pantalla">
+    <div class="caja">Aquí irá tu horario semanal con resaltado de la hora actual.</div>
+  </section>
+
+  <section id="p-expulsiones" class="pantalla">
+    <div class="caja">Aquí irá el registro rápido de expulsiones, fecha, motivo y aviso a familias.</div>
+  </section>
+
+  <section id="p-equipos" class="pantalla">
+    <div class="caja">Aquí irá el generador automático de equipos a partir de tus listas de alumnos.</div>
+  </section>
+
+  <section id="p-tareas" class="pantalla">
+    <div class="caja">Aquí irá tu lista personal de tareas pendientes y recordatorios del instituto.</div>
+  </section>
+
+  <!-- BARRA DE NAVEGACIÓN INFERIOR -->
+  <nav class="barra-inferior">
+    <button class="nav-item activo" id="nav-inicio" onclick="irA('inicio', 'Inicio')">
+      <span class="ico">🏠</span>
+      <span>Inicio</span>
+    </button>
+    <button class="nav-item" id="nav-grupos" onclick="irA('grupos', 'Grupos')">
+      <span class="ico">👥</span>
+      <span>Grupos</span>
+    </button>
+    <button class="nav-item" id="nav-horario" onclick="irA('horario', 'Horario')">
+      <span class="ico">🗓️</span>
+      <span>Horario</span>
+    </button>
+    <button class="nav-item" id="nav-tareas" onclick="irA('tareas', 'Mis tareas')">
+      <span class="ico">✅</span>
+      <span>Tareas</span>
+    </button>
+  </nav>
+
+  <script>
+    // Mostrar fecha actual en español
+    const opcionesFecha = { weekday: 'long', day: 'numeric', month: 'long' };
+    document.getElementById('fecha-actual').textContent = new Date().toLocaleDateString('es-ES', opcionesFecha);
+
+    // Navegación entre pantallas
+    function irA(id, titulo) {
+      document.querySelectorAll('.pantalla').forEach(p => p.classList.remove('activa'));
+      document.getElementById('p-' + id).classList.add('activa');
+      document.getElementById('titulo-pantalla').textContent = titulo;
+
+      document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('activo'));
+      const navActivo = document.getElementById('nav-' + id);
+      if (navActivo) navActivo.classList.add('activo');
+      window.scrollTo(0, 0);
+    }
+
+    // Sistema base de almacenamiento local
+    let datosApp = JSON.parse(localStorage.getItem('cuadernoDocenteV1')) || {
+      grupos: [],
+      horario: {},
+      expulsiones: [],
+      tareas: []
+    };
+
+    function guardarLocal() {
+      localStorage.setItem('cuadernoDocenteV1', JSON.stringify(datosApp));
+    }
+
+    function exportarDatos() {
+      const blob = new Blob([JSON.stringify(datosApp, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const fecha = new Date().toISOString().slice(0, 10);
+      a.href = url;
+      a.download = `copia-cuaderno-${fecha}.json`;
+      a.click();
+    }
+
+    function importarDatos(evento) {
+      const archivo = evento.target.files[0];
+      if (!archivo) return;
+      const lector = new FileReader();
+      lector.onload = function(e) {
+        try {
+          datosApp = JSON.parse(e.target.result);
+          guardarLocal();
+          alert('Copia restaurada correctamente.');
+          location.reload();
+        } catch (err) {
