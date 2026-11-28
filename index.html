@@ -1,7 +1,7 @@
 <!doctype html>
-<!-- Mi aula EF · Versión 4.1 · Edición GitHub de archivo único.
+<!-- Mi aula EF · Versión 4.2 · Edición GitHub de archivo único.
      Código, catálogo y biblioteca de Excel incluidos. No contiene datos del alumnado.
-     Las copias de las versiones 1, 2, 3 y 4 se restauran desde Ajustes.
+     Las copias de las versiones 1, 2, 3, 4 y 5 se restauran desde Ajustes.
      Copia TODO este archivo, desde <!doctype html> hasta </html>, en index.html. -->
 <html lang="es">
 <head>
@@ -66,6 +66,15 @@
 .role-members-picker label.role-member-taken{background:#f5f5f1;color:#7c837a}.role-members-picker label small{display:block;font-size:.75rem;font-weight:400;margin-top:4px;color:#8a6d38}.role-members-picker input:disabled{cursor:not-allowed}.role-members-picker input:disabled+span{opacity:.65}
 @media(max-width:700px){body.attendance-page .topbar,body.attendance-page .page-footer{display:none}body.attendance-page #main{padding:calc(8px + env(safe-area-inset-top)) 10px calc(90px + env(safe-area-inset-bottom));min-height:100dvh}.attendance-shell .attendance-name h3{font-size:12.5px;line-height:15px}.attendance-heading h1{font-size:1.17rem}.attendance-shell .attendance-totals{font-size:11px;gap:7px}.attendance-context strong{font-size:12px}.attendance-context small{font-size:10.5px}.attendance-heading{margin-bottom:6px}.attendance-mini{font-size:11px}.attendance-expanded{padding-top:calc(8px + env(safe-area-inset-top))}}
 @media(max-width:350px){.attendance-shell{--attendance-control:33px;--attendance-gap:3px;--attendance-actions:141px}.attendance-shell .attendance-control{height:34px;min-height:34px}.attendance-shell .attendance-pupil{gap:6px;padding-inline:5px}.attendance-columns{padding-inline:5px}.attendance-shell .attendance-totals{gap:5px;font-size:10px}.attendance-mini{padding-inline:6px}.attendance-context-edit{font-size:10px}}
+
+  </style>
+
+  <!-- theory.css -->
+  <style>
+/* Tareas teóricas · Registro compacto y seguimiento por clase */
+.theory-module{min-width:0}.theory-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:18px}.theory-heading h1{font-size:1.7rem;line-height:1.2}.theory-heading p{font-size:.85rem;color:var(--muted);margin-top:6px}.theory-heading .btn{font-size:.8rem;min-height:38px;padding:9px 12px}.theory-selectors{display:grid;grid-template-columns:1fr 1.4fr;gap:14px;margin-bottom:8px}.theory-selectors .form-field{margin-bottom:0;gap:4px}.theory-selectors .form-field>span{font-size:.75rem}.theory-selectors select{min-height:38px;height:38px;padding:6px 32px 6px 10px;font-size:16px}.theory-session-summary{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:11px 0 8px;color:#6b7b70;font-size:.75rem}.theory-autosave{margin-left:auto;color:#497159;font-size:.7rem}.theory-roster{display:block}.theory-student{display:grid;grid-template-columns:minmax(0,1fr) 146px;align-items:center;gap:9px;height:46px;min-height:46px;padding:4px 7px;border:1px solid #e1e8e0;background:white;border-radius:7px;margin-bottom:2px}.theory-student h3{font-size:.85rem;line-height:1.2;font-weight:550;min-width:0;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.theory-student.theory-delivered{background:#f7fcf5}.theory-two{display:grid;grid-template-columns:94px 48px;gap:4px;align-items:center}.theory-delivery,.theory-score{height:36px;min-height:36px;display:flex;align-items:center;justify-content:center;gap:4px;background:#f5f7f4;border:1px solid #dfe6dc;border-radius:6px;color:#849078;font-size:11px;font-weight:550;min-width:0}.theory-delivery svg{width:14px;height:14px}.theory-delivery.is-delivered{color:#2a6740;background:#ddefd9;border-color:#a5c59c}.theory-score{background:#f1ecf8;border-color:#e1d9ed;color:#66508c}.theory-score select{appearance:none;-webkit-appearance:none;background:none;border:0;width:100%;min-height:34px;height:34px;padding:0;border-radius:6px;color:inherit;font-size:16px;line-height:1;text-align:center;text-align-last:center;font-weight:600}.theory-columns{display:flex;justify-content:space-between;gap:9px;font-size:10px;color:#7b8c7d;padding:0 7px;margin-bottom:4px}.theory-columns>div{display:grid;grid-template-columns:94px 48px;gap:4px;text-align:center}.theory-help{margin:12px 0 23px;font-size:.78rem!important;line-height:1.6}.theory-overview-card{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:24px 0}.theory-overview-card p{font-size:.85rem;line-height:1.6;color:var(--muted);margin-top:9px}.theory-overview-card .btn{flex-shrink:0}.theory-overview-controls{margin-bottom:14px}.theory-overview-controls .check-label{margin:0}.theory-overview-controls input[type=search]{font-size:16px}.theory-scroll-hint{display:flex;align-items:center;gap:7px;color:#69806f;font-size:.8rem!important;margin:0 0 10px}.theory-scroll-hint svg{width:17px;height:17px;flex-shrink:0}.theory-table-scroll{max-width:100%;max-height:65dvh;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;border:1px solid #dbe4da;border-radius:12px;background:white;isolation:isolate;scrollbar-width:thin}.theory-table-scroll:focus-visible{outline:2px solid var(--green);outline-offset:3px}.theory-table{border-spacing:0;table-layout:fixed;width:max-content;min-width:100%;font-size:.77rem}.theory-table th,.theory-table td{width:130px;min-width:130px;max-width:130px;box-sizing:border-box;padding:10px;border-right:1px solid #e3e9e0;border-bottom:1px solid #e3e9e0;text-align:center;vertical-align:middle;overflow-wrap:anywhere}.theory-table th:first-child{position:sticky;left:0;z-index:2;width:180px;min-width:180px;max-width:180px;background:#f4f7f0;text-align:left;box-shadow:2px 0 4px #28462b08}.theory-table thead th{position:sticky;top:0;z-index:3;background:#eaf1e5;color:#3a5c3c;font-weight:600;vertical-align:top}.theory-table thead th:first-child{z-index:4;background:#e5eeda}.theory-table thead button{width:100%;text-align:center;border:0;background:none;color:inherit;font-size:.78rem;line-height:1.4;font-weight:600;padding:0;min-height:36px;overflow-wrap:anywhere}.theory-table thead button:disabled{cursor:default;opacity:.65}.theory-table th small{display:block;color:#8b977e;font-size:10px;font-weight:400;margin-top:4px}.theory-table td>span{display:block;font-size:11px}.theory-table td>strong{display:block;font-size:12px;margin-top:4px;font-weight:550}.theory-cell-delivered{background:#edf7e9;color:#377141}.theory-cell-pending{color:#9c7a42;background:#fffdf6}.theory-cell-pending strong{color:#60795a}.theory-cell-unassigned{color:#99a091;background:#f8faf6}.theory-no-results{text-align:left!important;color:#7a886f}.theory-result-count{margin:12px 0 24px;font-size:.76rem!important}.theory-settings{margin-top:28px;scroll-margin-top:16px}.theory-settings .eyebrow{display:block;margin-bottom:6px;color:#6c8b5b}.theory-settings .section-title{gap:15px;flex-wrap:wrap}.theory-settings>.classroom-help{margin-bottom:18px}.theory-task-config{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 0;border-top:1px solid var(--border);min-width:0}.theory-task-config>div:first-child{min-width:0}.theory-task-config h3{font-size:1rem;overflow-wrap:anywhere}.theory-task-config p{font-size:.78rem;line-height:1.5;margin-top:6px;color:var(--muted);overflow-wrap:anywhere}.theory-task-config .button-row{flex-shrink:0;gap:7px}.theory-task-config .btn{font-size:.75rem;padding:8px 11px;min-height:38px}.theory-archived{margin-top:20px}.theory-archived summary,.theory-specific summary{cursor:pointer;font-size:.9rem;color:#5e765a;padding:9px 0}.theory-targets{border:1px solid var(--border);border-radius:10px;padding:12px 15px;margin-bottom:15px}.theory-targets legend{font-size:.9rem;font-weight:600;padding:0 6px}.theory-targets>p{font-size:.78rem;color:var(--muted);margin-bottom:9px}.theory-targets label{display:flex;gap:10px;align-items:flex-start;padding:9px 0;font-size:.9rem;line-height:1.4}.theory-targets input{width:18px;height:18px;accent-color:var(--green);flex-shrink:0;margin-top:1px}.theory-targets small{display:block;font-size:.74rem;color:#8c9c80;margin-top:3px}.theory-specific{margin-bottom:20px}.theory-specific .theory-targets{margin-top:10px}.theory-specific>p{font-size:.8rem!important}
+@media(max-width:700px){.theory-heading{gap:8px;align-items:center;margin-bottom:14px}.theory-heading h1{font-size:1.35rem}.theory-heading p{display:none}.theory-heading .btn{font-size:11px;padding:7px 8px;gap:5px;min-height:34px}.theory-heading .btn svg{width:14px}.theory-module .classroom-tabs{margin-bottom:14px}.theory-selectors{grid-template-columns:1fr;gap:8px}.theory-selectors .form-field{display:grid;grid-template-columns:64px minmax(0,1fr);gap:7px;align-items:center}.theory-selectors .form-field>span{font-size:11px;line-height:1.3}.theory-selectors select{height:36px;min-height:36px;font-size:16px}.theory-student h3{font-size:12.5px;line-height:15px}.theory-session-summary{font-size:11px;gap:10px;margin-top:9px}.theory-autosave{font-size:10px}.theory-student{padding-inline:6px}.theory-columns{padding-inline:6px}.theory-help{font-size:11px!important;margin-top:10px}.theory-overview-card{align-items:stretch;flex-direction:column;padding:18px;gap:15px}.theory-overview-card p{font-size:.8rem}.theory-overview-card .btn{width:100%;font-size:.8rem}.theory-overview-controls{padding:17px 14px}.theory-overview-controls .form-grid{grid-template-columns:1fr}.theory-overview-controls .check-label{font-size:12px}.theory-table th:first-child{width:135px;min-width:135px;max-width:135px;font-size:11px}.theory-table th,.theory-table td{width:112px;min-width:112px;max-width:112px;padding:9px 7px}.theory-table thead button{font-size:11px}.theory-table-scroll{max-height:66dvh}.theory-task-config{flex-direction:column;align-items:stretch;gap:10px}.theory-task-config h3{font-size:.94rem}.theory-task-config .button-row{justify-content:flex-end}.theory-task-config .btn{font-size:12px}.theory-settings{padding:18px 15px}.theory-settings .section-title{align-items:flex-start}.theory-settings .section-title>.btn{font-size:12px;min-height:38px;padding:9px 12px}.theory-settings>.classroom-help{font-size:12px!important}}
+@media(max-width:350px){.theory-student{grid-template-columns:minmax(0,1fr) 128px;gap:6px}.theory-two,.theory-columns>div{grid-template-columns:80px 44px}.theory-delivery{font-size:10px}.theory-delivery svg{width:12px}.theory-autosave{display:none}}
 
   </style>
 </head>
@@ -6169,7 +6178,7 @@ J1q++2jtBt3k9f7n++//30qRTfOQvAsmE9i3H07e+jxGVfsyTtsf0RJp8j//H9olai0rAwgA
     if(['nonbinary','no binario','no binaria','no binarie','nb','otro'].includes(v))return 'nonbinary';
     return 'unspecified';
   }
-  const empty = () => ({schema: 4, attendance:[], attendanceChecks:[], roleTeams:[], groups: [], lessons: [], tasks: [], expulsions: [], deliveries: [], calendar: [], roles:[], roleAssignments:[], roleGrades:[], teamSets:[], roleDefaults:{scale:{min:0,max:10,step:0.1}}, periods: Array.from({length: 6}, (_, i) => ({id: 'p' + (i + 1), label: (i + 1) + 'ª hora', start: '', end: ''})), settings: {name: 'Javier', year: '2026–2027'}});
+  const empty = () => ({schema: 5, theoryTasks:[], theoryRecords:[], attendance:[], attendanceChecks:[], roleTeams:[], groups: [], lessons: [], tasks: [], expulsions: [], deliveries: [], calendar: [], roles:[], roleAssignments:[], roleGrades:[], teamSets:[], roleDefaults:{scale:{min:0,max:10,step:0.1}}, periods: Array.from({length: 6}, (_, i) => ({id: 'p' + (i + 1), label: (i + 1) + 'ª hora', start: '', end: ''})), settings: {name: 'Javier', year: '2026–2027'}});
   function migrate(value) {
     const state = JSON.parse(JSON.stringify(value));
     if (state?.schema === 1) Object.assign(state, {schema: 2, expulsions: [], deliveries: [], calendar: []});
@@ -6178,6 +6187,7 @@ J1q++2jtBt3k9f7n++//30qRTfOQvAsmE9i3H07e+jxGVfsyTtsf0RJp8j//H9olai0rAwgA
       for(const g of state.groups||[])for(const s of g.students||[])if(s.gender===undefined)s.gender='unspecified';
     }
     if (state?.schema === 3) Object.assign(state,{schema:4,attendance:[],attendanceChecks:[],roleTeams:[]});
+    if (state?.schema === 4) Object.assign(state,{schema:5,theoryTasks:[],theoryRecords:[]});
     return validate(state);
   }
   const initials = name => clean(name).split(' ').filter(Boolean).slice(0, 2).map(x => x[0]).join('').toUpperCase();
@@ -6186,7 +6196,7 @@ J1q++2jtBt3k9f7n++//30qRTfOQvAsmE9i3H07e+jxGVfsyTtsf0RJp8j//H9olai0rAwgA
     const arr = (x, max) => Array.isArray(x) && x.length <= max;
     const unique = xs => new Set(xs).size === xs.length;
     const time = x => x === '' || /^([01]\d|2[0-3]):[0-5]\d$/.test(x);
-    if (!state || state.schema !== 4 || !arr(state.groups, 200) || !arr(state.lessons, 2000) || !arr(state.tasks, 10000) || !arr(state.periods, 12)) throw Error('La copia no tiene un formato compatible.');
+    if (!state || state.schema !== 5 || !arr(state.groups, 200) || !arr(state.lessons, 2000) || !arr(state.tasks, 10000) || !arr(state.periods, 12)) throw Error('La copia no tiene un formato compatible.');
     if (!state.settings || !str(state.settings.name, 100) || !str(state.settings.year, 30)) throw Error('La configuración de la copia no es válida.');
     if (!state.periods.length || !state.periods.every(p => p && str(p.id, 100) && str(p.label, 100) && str(p.start, 5) && str(p.end, 5) && time(p.start) && time(p.end) && ((!p.start && !p.end) || (p.start && p.end && p.start < p.end))) || !unique(state.periods.map(p => p.id))) throw Error('Las horas de la copia no son válidas.');
     if (!state.groups.every(g => g && str(g.id, 100) && clean(g.name) && str(g.name, 100) && colors.includes(g.color) && arr(g.students, 1000) && g.students.every(s => s && str(s.id, 100) && str(s.name, 250) && clean(s.name) && (s.gender===undefined || genders.includes(s.gender))) && unique(g.students.map(s => s.id))) || !unique(state.groups.map(g => g.id)) || !unique(state.groups.map(g => key(g.name)))) throw Error('Los grupos de la copia no son válidos.');
@@ -6205,6 +6215,7 @@ J1q++2jtBt3k9f7n++//30qRTfOQvAsmE9i3H07e+jxGVfsyTtsf0RJp8j//H9olai0rAwgA
     if (!unique(state.expulsions.map(e=>e.id))) throw Error('Hay registros de expulsiones duplicados.');
     if(!arr(state.roles,2000)||!arr(state.roleAssignments,10000)||!arr(state.roleGrades,100000)||!arr(state.teamSets,2000)||!state.roleDefaults)throw Error('Los datos de roles y equipos no son válidos.');
     if(!arr(state.attendance,200000)||!arr(state.roleTeams,5000))throw Error('Los datos de asistencia y equipos de roles no son válidos.');
+    if(!arr(state.theoryTasks,5000)||!arr(state.theoryRecords,100000))throw Error('Los datos de tareas teóricas no son válidos.');
     return state;
   }
   function guessColumns(rows, sheetName) {
@@ -7319,6 +7330,135 @@ window.EF_CATALOG = {"schema_version":1,"resumen":{"temas":19,"tareas_cortas":13
 
 ;
 
+// ==================== theory-core.js ====================
+(function(root){
+  'use strict';
+  const node=typeof module!=='undefined'&&module.exports,EF=node?require('./core.js'):root.EF;
+  const COURSES={'eso-1':'1º ESO','eso-2':'2º ESO','eso-3':'3º ESO','eso-4':'4º ESO','bach-1':'1º Bachillerato','bach-2':'2º Bachillerato'};
+  const own=(v,k)=>Object.prototype.hasOwnProperty.call(v,k),clone=v=>JSON.parse(JSON.stringify(v));
+  function courseOf(group){const name=EF.key(group?.name||'').replace(/[ºª°\.\s_-]/g,'');let m=name.match(/^([1-4])(?:eso|educacionsecundaria)/);if(m)return 'eso-'+m[1];m=name.match(/^([12])bach/);return m?'bach-'+m[1]:'';}
+  function applies(task,group){return !!task&&!!group&&(task.targetGroupIds.includes(group.id)||task.targetCourses.includes(courseOf(group)));}
+  function tasksForClass(state,gid,includeArchived=false){const group=state.groups.find(g=>g.id===gid),recorded=new Set(state.theoryRecords.filter(r=>r.groupId===gid).map(r=>r.taskId));return state.theoryTasks.filter(t=>(includeArchived||!t.archived)&&(applies(t,group)||recorded.has(t.id))).sort((a,b)=>a.createdAt.localeCompare(b.createdAt)||a.title.localeCompare(b.title,'es'));}
+  function classes(state){const map=new Map(state.groups.map(g=>[g.id,g]));for(const r of state.theoryRecords)if(!map.has(r.groupId))map.set(r.groupId,{id:r.groupId,name:r.groupName+' · Archivada',students:[],archived:true});return [...map.values()];}
+  function pupils(state,gid,taskId=''){
+    const group=state.groups.find(g=>g.id===gid),task=state.theoryTasks.find(t=>t.id===taskId),includeCurrent=!taskId||applies(task,group),map=new Map((includeCurrent?group?.students||[]:[]).map(s=>[s.id,s]));
+    for(const r of state.theoryRecords.filter(r=>r.groupId===gid&&(!taskId||r.taskId===taskId)))if(!map.has(r.studentId))map.set(r.studentId,{id:r.studentId,name:r.studentName,archived:true});
+    return [...map.values()].sort((a,b)=>a.name.localeCompare(b.name,'es'));
+  }
+  const recordKey=r=>JSON.stringify([r.taskId,r.groupId,r.studentId]);
+  function record(state,gid,taskId,studentId){return state.theoryRecords.find(r=>r.groupId===gid&&r.taskId===taskId&&r.studentId===studentId)||null;}
+  function localDate(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+  function validDate(value){if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;const d=new Date(value+'T12:00:00');return Number.isFinite(d.getTime())&&d.getFullYear()===+value.slice(0,4)&&d.getMonth()+1===+value.slice(5,7)&&d.getDate()===+value.slice(8,10);}
+  function validTime(value){return typeof value==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(value)&&Number.isFinite(Date.parse(value));}
+  function writeRecord(state,gid,taskId,studentId,patch){
+    const task=state.theoryTasks.find(t=>t.id===taskId),student=pupils(state,gid,taskId).find(s=>s.id===studentId),group=classes(state).find(g=>g.id===gid),old=record(state,gid,taskId,studentId);
+    if(!task||!student||!group)throw Error('Revisa la tarea, la clase y el alumno seleccionado.');
+    if(task.archived)throw Error('Recupera primero la tarea archivada para modificar sus registros.');
+    const next={id:old?.id||EF.id(),taskId,taskTitle:task.title,groupId:gid,groupName:old?.groupName||group.name,studentId,studentName:student.name,delivered:false,deliveredAt:'',score:null,...old,...patch,updatedAt:new Date().toISOString()};
+    if(typeof next.delivered!=='boolean'||!(next.score===null||Number.isInteger(next.score)&&next.score>=0&&next.score<=10)||next.delivered&&!validDate(next.deliveredAt)||!next.delivered&&next.deliveredAt!=='')throw Error('El estado de entrega o la nota no es válido.');
+    const i=state.theoryRecords.findIndex(r=>recordKey(r)===recordKey(next));if(i<0)state.theoryRecords.push(next);else state.theoryRecords[i]=next;return next;
+  }
+  function setDelivery(state,gid,taskId,studentId,delivered,date=localDate()){
+    if(typeof delivered!=='boolean')throw Error('La entrega debe estar marcada o desmarcada.');
+    return writeRecord(state,gid,taskId,studentId,{delivered,deliveredAt:delivered?date:''});
+  }
+  function setGrade(state,gid,taskId,studentId,value){const score=value===''||value===null?null:Number(value);if(score!==null&&(!Number.isInteger(score)||score<0||score>10))throw Error('Selecciona una nota entera entre 0 y 10.');return writeRecord(state,gid,taskId,studentId,{score});}
+  function saveTask(state,data){
+    const old=state.theoryTasks.find(t=>t.id===data.id),title=EF.clean(data.title),targetCourses=[...new Set(data.targetCourses||[])],targetGroupIds=[...new Set(data.targetGroupIds||[])];
+    if(!title||title.length>200)throw Error('Escribe el nombre de la tarea, de hasta 200 caracteres.');
+    if(!targetCourses.length&&!targetGroupIds.length)throw Error('Selecciona al menos un curso o una clase.');
+    if(targetCourses.some(c=>!own(COURSES,c))||targetGroupIds.some(id=>!state.groups.some(g=>g.id===id)&&!old?.targetGroupIds.includes(id)))throw Error('Revisa los cursos y las clases seleccionados.');
+    const now=new Date().toISOString(),task={id:old?.id||EF.id(),title,targetCourses,targetGroupIds,archived:old?.archived||false,createdAt:old?.createdAt||now,updatedAt:now};
+    const i=state.theoryTasks.findIndex(t=>t.id===task.id);if(i<0)state.theoryTasks.push(task);else state.theoryTasks[i]=task;return task;
+  }
+  function archiveTask(state,id,archived){const task=state.theoryTasks.find(t=>t.id===id);if(!task)throw Error('No se ha encontrado la tarea.');task.archived=!!archived;task.updatedAt=new Date().toISOString();}
+  function overview(state,gid,query='',includeArchived=false){
+    const group=classes(state).find(g=>g.id===gid),tasks=tasksForClass(state,gid,includeArchived),rows=pupils(state,gid).filter(s=>EF.key(s.name).includes(EF.key(query))),index=new Map(state.theoryRecords.filter(r=>r.groupId===gid).map(r=>[JSON.stringify([r.taskId,r.studentId]),r]));
+    return {group,tasks,rows:rows.map(student=>({student,cells:tasks.map(task=>{const r=index.get(JSON.stringify([task.id,student.id]));return {taskId:task.id,assigned:applies(task,state.groups.find(g=>g.id===gid))||!!r,delivered:r?.delivered||false,deliveredAt:r?.deliveredAt||'',score:r?.score??null};})}))};
+  }
+  function validateState(state){
+    const str=(v,n)=>typeof v==='string'&&v.length>0&&v.length<=n,unique=vs=>new Set(vs).size===vs.length;
+    if(!Array.isArray(state.theoryTasks)||state.theoryTasks.length>5000||!Array.isArray(state.theoryRecords)||state.theoryRecords.length>100000)throw Error('Los datos de tareas teóricas no son válidos.');
+    for(const t of state.theoryTasks)if(!t||!str(t.id,200)||!str(t.title,200)||!EF.clean(t.title)||!Array.isArray(t.targetCourses)||t.targetCourses.length>6||!t.targetCourses.every(c=>own(COURSES,c))||!unique(t.targetCourses)||!Array.isArray(t.targetGroupIds)||t.targetGroupIds.length>200||!t.targetGroupIds.every(id=>str(id,100))||!unique(t.targetGroupIds)||!t.targetCourses.length&&!t.targetGroupIds.length||typeof t.archived!=='boolean'||!validTime(t.createdAt)||!validTime(t.updatedAt))throw Error('Una tarea teórica no tiene un formato válido.');
+    if(!unique(state.theoryTasks.map(t=>t.id)))throw Error('Hay tareas teóricas duplicadas.');const taskIds=new Set(state.theoryTasks.map(t=>t.id));
+    for(const r of state.theoryRecords)if(!r||!str(r.id,200)||!str(r.taskId,200)||!taskIds.has(r.taskId)||!str(r.taskTitle,200)||!str(r.groupId,100)||!str(r.groupName,100)||!str(r.studentId,100)||!str(r.studentName,250)||typeof r.delivered!=='boolean'||r.delivered&&!validDate(r.deliveredAt)||!r.delivered&&r.deliveredAt!==''||!(r.score===null||Number.isInteger(r.score)&&r.score>=0&&r.score<=10)||!validTime(r.updatedAt))throw Error('Un registro de tarea teórica no tiene un formato válido.');
+    if(!unique(state.theoryRecords.map(recordKey))||!unique(state.theoryRecords.map(r=>r.id)))throw Error('Hay registros de tareas teóricas duplicados.');return state;
+  }
+  const api={COURSES,courseOf,applies,tasksForClass,classes,pupils,recordKey,record,setDelivery,setGrade,saveTask,archiveTask,overview,validateState};if(node)module.exports=api;else root.EFTheoryDomain=api;
+})(globalThis);
+
+;
+
+// ==================== theory.js ====================
+(function(root){
+  'use strict';
+  const D=root.EFTheoryDomain;let H,gid='',tid='',overviewId='',search='',showArchived=false;
+  const S=()=>H.getState(),e=x=>H.esc(x),$=s=>document.querySelector(s),btn=(...args)=>H.btn(...args);
+  const options=(list,current)=>list.map(v=>`<option value="${e(v.id)}" ${v.id===current?'selected':''}>${e(v.name||v.title)}</option>`).join('');
+  function init(host){H=host;}
+  function clear(){gid='';tid='';overviewId='';search='';showArchived=false;}
+  function ensure(){const list=D.classes(S());if(!list.some(g=>g.id===gid)){gid=list[0]?.id||'';tid='';}if(!list.some(g=>g.id===overviewId))overviewId=gid;if(tid&&!D.tasksForClass(S(),gid).some(t=>t.id===tid))tid='';}
+  function openRegistration(id,taskId){gid=id;tid=taskId;location.hash='teoricas';H.refresh();}
+  function destinations(task){return [...task.targetCourses.map(c=>D.COURSES[c]),...task.targetGroupIds.map(id=>S().groups.find(g=>g.id===id)?.name||S().theoryRecords.find(r=>r.groupId===id)?.groupName||'Clase archivada')].join(' · ');}
+  function row(student){const r=D.record(S(),gid,tid,student.id),delivered=r?.delivered||false;return `<article class="theory-student ${delivered?'theory-delivered':''}" data-theory-pupil="${e(student.id)}"><h3 title="${e(student.name)}">${e(student.name)}${student.archived?'<span class="sr-only"> · Alumno archivado</span>':''}</h3><div class="theory-two"><button type="button" class="theory-delivery ${delivered?'is-delivered':''}" data-action="theory-delivery" data-student="${e(student.id)}" aria-pressed="${delivered}" aria-label="Entregada: ${e(student.name)}" title="${delivered?'Desmarcar entrega':'Marcar como entregada'}">${H.ic(delivered?'checkSquare':'file')}<span>Entregada</span></button><label class="theory-score"><span class="sr-only">Calificación</span><select data-theory-score="${e(student.id)}" aria-label="Nota de ${e(student.name)}"><option value="">Nota</option>${Array.from({length:11},(_,n)=>`<option value="${n}" ${r?.score===n?'selected':''}>${n}</option>`).join('')}</select></label></div></article>`;}
+  function render(){
+    ensure();const general=location.hash.split('/')[1]==='general';
+    const header=`<div class="theory-heading"><div><h1>Tareas teóricas</h1><p>Entregas y calificaciones, por clase.</p></div><a class="btn secondary" href="#teoricas/configurar">${H.ic('settings')}Configurar</a></div><nav class="classroom-tabs" aria-label="Tareas teóricas"><a href="#teoricas" class="${!general?'active':''}">Registrar</a><a href="#teoricas/general" class="${general?'active':''}">Vista general</a></nav>`;
+    return `<div class="classroom-module theory-module">${header}${general?renderOverview():renderRegistration()}${general?'':overviewCard()}${renderConfig()}</div>`;
+  }
+  function renderRegistration(){
+    const classes=D.classes(S());if(!classes.length)return H.emptyBlock('users','Añade primero tus clases y alumnado','','<a class="btn" href="#grupos">Mis grupos</a>');
+    const tasks=D.tasksForClass(S(),gid),group=S().groups.find(g=>g.id===gid),task=S().theoryTasks.find(t=>t.id===tid);
+    const selectors=`<section class="theory-selectors"><label class="form-field"><span>1. Clase</span><select id="theory-class">${options(classes,gid)}</select></label><label class="form-field"><span>2. Tarea teórica</span><select id="theory-task"><option value="">${tasks.length?'Elige una tarea':'No hay tareas para esta clase'}</option>${tasks.map(t=>`<option value="${e(t.id)}" ${tid===t.id?'selected':''}>${e(t.title)}${!D.applies(t,group)?' · Registro anterior':''}</option>`).join('')}</select></label></section>`;
+    if(!task)return selectors+H.emptyBlock('file',tasks.length?'Elige la tarea para registrar entregas y notas':'Esta clase todavía no tiene tareas teóricas',tasks.length?'La lista aparecerá al seleccionar una tarea.':'Crea una tarea al final de esta pantalla.',btn('Nueva tarea teórica','theory-new','plus'));
+    const students=D.pupils(S(),gid,tid),records=students.map(s=>D.record(S(),gid,tid,s.id)),count=records.filter(r=>r?.delivered).length,graded=records.filter(r=>r&&r.score!==null).length;
+    return selectors+`<div class="theory-session-summary"><span><strong>${count}/${students.length}</strong> entregadas</span><span>${graded} con nota</span><span class="theory-autosave">Guardado automático</span></div><div class="theory-columns" aria-hidden="true"><span>Alumnado</span><div><span>Entrega</span><span>0–10</span></div></div><div class="theory-roster">${students.length?students.map(row).join(''):'<p class="classroom-help">No hay alumnado en esta clase.</p>'}</div><p class="classroom-help theory-help">Pulsa «Entregada» para marcar o desmarcar la entrega. La nota se guarda por separado; una casilla vacía significa «Sin calificar» y el cero es una nota válida.</p>`;
+  }
+  function overviewCard(){return `<section class="classroom-card theory-overview-card"><div><h2>Todo el seguimiento de una clase</h2><p>Alumnado en filas y tareas en columnas, con entregas y notas. Busca un alumno y desliza la tabla para consultar más tareas.</p></div>${btn('Ver vista general','theory-overview','grid','secondary')}</section>`;}
+  function renderOverview(){
+    const classes=D.classes(S());if(!classes.length)return H.emptyBlock('users','Añade primero tus clases','','<a class="btn" href="#grupos">Mis grupos</a>');
+    return `<section class="classroom-card theory-overview-controls"><div class="form-grid"><label class="form-field"><span>Clase de la vista general</span><select id="theory-overview-class">${options(classes,overviewId)}</select></label><label class="form-field"><span>Buscar alumno o alumna</span><input type="search" id="theory-overview-search" value="${e(search)}" placeholder="Nombre o apellidos"></label></div><label class="check-label"><input type="checkbox" id="theory-show-archived" ${showArchived?'checked':''}>Mostrar también tareas archivadas</label></section><p class="theory-scroll-hint">${H.ic('grid')}Desliza la tabla hacia la derecha para ver todas las tareas. Los nombres permanecen fijos.</p><div id="theory-overview-results" aria-live="polite">${overviewResults()}</div>`;
+  }
+  function overviewResults(){
+    const model=D.overview(S(),overviewId,search,showArchived);if(!model.tasks.length)return H.emptyBlock('file','No hay tareas asignadas a esta clase','Puedes crearlas en Configurar tareas, al final de la pantalla.');
+    const body=model.rows.map(({student,cells})=>`<tr><th scope="row">${e(student.name)}${student.archived?'<small>Archivado/a</small>':''}</th>${cells.map(cell=>`<td class="${!cell.assigned?'theory-cell-unassigned':cell.delivered?'theory-cell-delivered':'theory-cell-pending'}">${!cell.assigned?'<span>No asignada</span>':`<span>${cell.delivered?'✓ Entregada':'Pendiente'}</span><strong>${cell.score===null?'Sin nota':e(cell.score)+'/10'}</strong>`}</td>`).join('')}</tr>`).join('');
+    return `<div class="theory-table-scroll" role="region" aria-label="Entregas y notas de todas las tareas de la clase" tabindex="0" data-theory-scroll="${e(overviewId)}"><table class="theory-table"><caption class="sr-only">${e(model.group?.name)}: estado de entregas y calificaciones por alumno y tarea.</caption><thead><tr><th scope="col">Alumno/a</th>${model.tasks.map(t=>`<th scope="col"><button type="button" data-action="theory-open-task" data-group="${e(overviewId)}" data-task="${e(t.id)}" ${t.archived?'disabled':''} title="${e(t.title)}">${e(t.title)}</button>${t.archived?'<small>Archivada</small>':''}</th>`).join('')}</tr></thead><tbody>${body||`<tr><td colspan="${model.tasks.length+1}" class="theory-no-results">No hay alumnos que coincidan con la búsqueda.</td></tr>`}</tbody></table></div><p class="classroom-help theory-result-count">${model.rows.length} alumnos/as · ${model.tasks.length} tareas. ${showArchived?'Incluye tareas archivadas.':''}</p>`;
+  }
+  function renderConfig(){
+    const active=S().theoryTasks.filter(t=>!t.archived),archived=S().theoryTasks.filter(t=>t.archived);
+    const taskCard=t=>`<article class="theory-task-config"><div><h3>${e(t.title)}</h3><p>${e(destinations(t))}</p></div><div class="button-row">${t.archived?btn('Recuperar','theory-unarchive','checkSquare','secondary',`data-id="${e(t.id)}" aria-label="Recuperar ${e(t.title)}"`):btn('Editar','theory-edit','edit','secondary',`data-id="${e(t.id)}" aria-label="Editar ${e(t.title)}"`)+btn('Archivar','theory-archive','file','secondary',`data-id="${e(t.id)}" aria-label="Archivar ${e(t.title)}"`)}</div></article>`;
+    return `<section id="theory-settings" class="classroom-card theory-settings" tabindex="-1"><div class="section-title"><div><span class="eyebrow">CONFIGURACIÓN</span><h2>Configurar tareas</h2></div>${btn('Nueva tarea teórica','theory-new','plus')}</div><p class="classroom-help">Introduce un nombre y los cursos o clases a los que va dirigida. Los cursos completos incluyen también las clases de ese curso que añadas más adelante, si su nombre identifica el curso.</p><div class="theory-task-list">${active.length?active.map(taskCard).join(''):'<p class="classroom-help">Todavía no has creado tareas teóricas.</p>'}</div>${archived.length?`<details class="theory-archived"><summary>Tareas archivadas · ${archived.length}</summary>${archived.map(taskCard).join('')}</details>`:''}</section>`;
+  }
+  function taskModal(id){
+    const old=S().theoryTasks.find(t=>t.id===id),group=S().groups.find(g=>g.id===gid),defaultCourse=D.courseOf(group),pickedCourses=old?.targetCourses||[],pickedGroups=old?.targetGroupIds||(group?[group.id]:[]);
+    H.showModal(old?'Editar tarea teórica':'Nueva tarea teórica',`<label class="form-field"><span>Nombre de la tarea teórica</span><input name="title" value="${e(old?.title||'')}" maxlength="200" placeholder="Por ejemplo, Ficha de calentamiento" required autofocus></label><fieldset class="theory-targets"><legend>Cursos completos</legend><p>Se asignará a todas las clases del curso elegido.</p>${Object.entries(D.COURSES).map(([code,label])=>`<label><input type="checkbox" name="course" value="${code}" ${pickedCourses.includes(code)?'checked':''}><span>${label}<small>${S().groups.filter(g=>D.courseOf(g)===code).map(g=>e(g.name)).join(' · ')||'Sin clases registradas todavía'}</small></span></label>`).join('')}</fieldset><details class="theory-specific" ${pickedGroups.length?'open':''}><summary>Clases concretas · opcional</summary><p class="classroom-help">Selecciona clases individuales si no quieres asignarla a todo el curso. Si el nombre de una clase no identifica su curso, elígela aquí.</p><div class="theory-targets">${S().groups.map(g=>`<label><input type="checkbox" name="group" value="${e(g.id)}" ${pickedGroups.includes(g.id)?'checked':''}><span>${e(g.name)}</span></label>`).join('')||'<p class="classroom-help">Todavía no hay clases creadas.</p>'}${(old?.targetGroupIds||[]).filter(id=>!S().groups.some(g=>g.id===id)).map(id=>`<input type="hidden" name="group" value="${e(id)}">`).join('')}</div></details><p class="classroom-help">Las notas y entregas guardadas se conservan aunque cambies el nombre o los destinatarios. ${defaultCourse?'La clase actual pertenece a '+e(D.COURSES[defaultCourse])+'.':''}</p>`,H.modalCancel()+H.modalSubmit('Guardar tarea'),fd=>{try{const data={id:old?.id,title:String(fd.get('title')||''),targetCourses:fd.getAll('course').map(String),targetGroupIds:fd.getAll('group').map(String)};let saved;if(H.commit(s=>{saved=D.saveTask(s,data);},'Tarea teórica guardada.')){if(saved&&D.applies(saved,S().groups.find(g=>g.id===gid)))tid=saved.id;H.closeModal();H.refresh();}}catch(error){H.modalError(error.message);}},true);
+  }
+  function handleAction(action,el){
+    if(!action.startsWith('theory-'))return false;
+    if(action==='theory-new')taskModal();
+    if(action==='theory-edit')taskModal(el.dataset.id);
+    if(action==='theory-overview'){overviewId=gid;search='';location.hash='teoricas/general';H.refresh();}
+    if(action==='theory-open-task')openRegistration(el.dataset.group,el.dataset.task);
+    if(action==='theory-delivery'){const r=D.record(S(),gid,tid,el.dataset.student);H.commit(s=>D.setDelivery(s,gid,tid,el.dataset.student,!r?.delivered,H.today()));}
+    if(action==='theory-archive'){const task=S().theoryTasks.find(t=>t.id===el.dataset.id);if(task)H.confirmModal('Archivar tarea',`«${task.title}» dejará de aparecer en el registro habitual. Sus entregas y notas se conservan y puedes recuperar la tarea desde Configurar tareas.`,'Archivar tarea',()=>{if(H.commit(s=>D.archiveTask(s,task.id,true),'Tarea archivada.'))H.closeModal();});}
+    if(action==='theory-unarchive')H.commit(s=>D.archiveTask(s,el.dataset.id,false),'Tarea recuperada.');
+    return true;
+  }
+  function handleChange(event){const el=event.target;
+    if(el.id==='theory-class'){gid=el.value;tid='';H.refresh();return true;}
+    if(el.id==='theory-task'){tid=el.value;H.refresh();return true;}
+    if(el.id==='theory-overview-class'){overviewId=el.value;search='';H.refresh();return true;}
+    if(el.id==='theory-show-archived'){showArchived=el.checked;H.refresh();return true;}
+    if(el.dataset.theoryScore){H.commit(s=>D.setGrade(s,gid,tid,el.dataset.theoryScore,el.value));return true;}
+    return false;
+  }
+  function handleInput(event){if(event.target.id!=='theory-overview-search')return false;search=event.target.value;const results=$('#theory-overview-results'),old=$('.theory-table-scroll'),scroll={left:old?.scrollLeft||0,top:old?.scrollTop||0};if(results){results.innerHTML=overviewResults();const next=$('.theory-table-scroll');if(next){next.scrollLeft=scroll.left;next.scrollTop=scroll.top;}}return true;}
+  function afterRender(){if(location.hash==='#teoricas/configurar')requestAnimationFrame(()=>$('#theory-settings')?.scrollIntoView({block:'start'}));}
+  root.EFTheory={init,clear,render,handleAction,handleChange,handleInput,afterRender};
+})(window);
+
+;
+
 // ==================== home.js ====================
 (function(root){
   'use strict';let H,lastMinute='';
@@ -7339,6 +7479,7 @@ window.EF_CATALOG = {"schema_version":1,"resumen":{"temas":19,"tareas_cortas":13
       ['asistencia','Asistencia','Pasa lista, anota la participación y califica la sesión.','checkSquare','pink',state.attendanceChecks.length+' listas guardadas'],
       ['expulsiones','Expulsiones','Sesiones afectadas, tareas y mensajes para las familias.','file','orange',state.expulsions.length+' registros'],
       ['equipos','Formar equipos','Reparte tu clase de forma aleatoria o manual.','users','teal',state.teamSets.length+' repartos guardados'],
+      ['teoricas','Tareas teóricas','Registra entregas, calificaciones y consulta el seguimiento de tu clase.','file','blue',state.theoryTasks.filter(t=>!t.archived).length+' tareas activas'],
       ['tareas','Mis tareas','Anota lo pendiente y consulta tus recordatorios.','checkSquare','green',pending.length+' tareas pendientes']
     ];
     return todayPanel()+`<div class="home-welcome"><h2>Hola, ${e(state.settings.name.split(' ')[0]||'profe')}.</h2><p>Tu aula, organizada a tu manera.</p></div><section><div class="section-title"><h2>¿Qué necesitas gestionar?</h2></div><div class="management-grid home-menu">${menu.map(([path,title,desc,icon,color,meta])=>`<a href="#${path}" class="management-tile"><span class="tile-symbol tint-${color}">${H.ic(icon)}</span><h3>${title}</h3><p>${desc}</p><div class="tile-footer"><span class="tile-meta">${e(meta)}</span></div></a>`).join('')}</div></section><section class="panel home-pending"><div class="section-title"><h2>Por hacer</h2><button type="button" class="text-btn" data-action="new-task">Añadir tarea</button></div><div class="panel-content">${pending.length?pending.slice(0,4).map(t=>H.taskRow(t,true)).join(''):H.emptyBlock('checkSquare','Nada pendiente, todo en orden','Anota una tarea cuando la necesites.')}</div></section>`;
@@ -7379,7 +7520,7 @@ const paths = {
 };
 const ic = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.file}</svg>`;
 const STORAGE = 'mi-aula-ef-v4', PREVIOUS_STORAGE = 'mi-aula-ef-v3', OLDER_STORAGE = 'mi-aula-ef-v2', LEGACY_STORAGE = 'mi-aula-ef-v1';
-function validateData(value){const next=EF.migrate(value);EFExpulsionDomain.validateCatalogueState(next,EF_CATALOG);EFClassroom.validateState(next);return EFSession.validateState(next);}
+function validateData(value){const next=EF.migrate(value);EFExpulsionDomain.validateCatalogueState(next,EF_CATALOG);EFClassroom.validateState(next);EFSession.validateState(next);return EFTheoryDomain.validateState(next);}
 let state = EF.empty(), storageIssue = '', rawSaved = '', legacySaved = '';
 try { legacySaved=localStorage.getItem(PREVIOUS_STORAGE)||localStorage.getItem(OLDER_STORAGE)||localStorage.getItem(LEGACY_STORAGE)||''; } catch {}
 try { rawSaved = await EFStorage.loadRaw() || legacySaved; if (rawSaved) state = validateData(JSON.parse(rawSaved)); }
@@ -7391,7 +7532,7 @@ let scheduleMode = matchMedia('(max-width:700px)').matches ? 'day' : 'week';
 let taskFilter = 'pending', groupSearch = '', studentSearch = '', toastTimer;
 let importer = null, currentModal = null, dialogOrigin = null;
 const DAYS = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes'];
-const nav = [{route:'inicio',label:'Inicio',icon:'home'},{route:'grupos',label:'Grupos',icon:'users'},{route:'roles',label:'Roles',icon:'spark'},{route:'asistencia',label:'Asistencia',icon:'checkSquare'},{route:'horario',label:'Horario',icon:'calendar'},{route:'expulsiones',label:'Expulsiones',icon:'file'},{route:'equipos',label:'Formar equipos',icon:'users'},{route:'tareas',label:'Tareas',icon:'checkSquare'}];
+const nav = [{route:'inicio',label:'Inicio',icon:'home'},{route:'grupos',label:'Grupos',icon:'users'},{route:'roles',label:'Roles',icon:'spark'},{route:'asistencia',label:'Asistencia',icon:'checkSquare'},{route:'horario',label:'Horario',icon:'calendar'},{route:'expulsiones',label:'Expulsiones',icon:'file'},{route:'equipos',label:'Formar equipos',icon:'users'},{route:'teoricas',label:'Tareas teóricas',icon:'file'},{route:'tareas',label:'Tareas',icon:'checkSquare'}];
 const route = () => (location.hash.slice(1) || 'inicio').split('/');
 const groupById = id => state.groups.find(g => g.id === id);
 const studentTotal = () => state.groups.reduce((n,g) => n + g.students.length, 0);
@@ -7401,7 +7542,7 @@ function notify(message) { clearTimeout(toastTimer); $('#toast').textContent = m
 function commit(change, message) {
   if (storageIssue) {notify('Revisa Ajustes antes de guardar nuevos datos.'); return false;}
   try {
-    const next = JSON.parse(JSON.stringify(state)); change(next); EF.validate(next);EFExpulsionDomain.validateCatalogueState(next,EF_CATALOG);EFClassroom.validateState(next);EFSession.validateState(next);
+    const next = JSON.parse(JSON.stringify(state)); change(next); EF.validate(next);EFExpulsionDomain.validateCatalogueState(next,EF_CATALOG);EFClassroom.validateState(next);EFSession.validateState(next);EFTheoryDomain.validateState(next);
     const bytes = JSON.stringify(next); persist(bytes); state = next; rawSaved = bytes;
     render(); if (message) notify(message); return true;
   } catch(error) { notify(error.name === 'QuotaExceededError' ? 'No hay espacio para guardar. Exporta una copia desde Ajustes.' : 'No se ha podido guardar: ' + error.message); return false; }
@@ -7414,20 +7555,23 @@ function emptyBlock(icon, title, desc = '', action = '') {return `<div class="em
 function lessonName(l) {return groupById(l.groupId)?.name || l.title || l.type;}
 function render() {
   const [page, item] = route();
+  const oldTheoryTable=$('.theory-table-scroll'),theoryPosition=oldTheoryTable?{key:oldTheoryTable.dataset.theoryScroll,left:oldTheoryTable.scrollLeft,top:oldTheoryTable.scrollTop}:null;
   const previousRoster=$('.attendance-roster'),rosterPosition=previousRoster?{key:previousRoster.dataset.sessionKey,top:previousRoster.scrollTop}:null;
   document.body.classList.toggle('attendance-page',page==='asistencia'&&item!=='historial');
   document.body.classList.toggle('attendance-focus',page==='asistencia'&&item!=='historial'&&EFAttendance.isExpanded());
-  for(const where of ['desktop-nav','mobile-nav']){const items=where==='mobile-nav'?[...nav.filter(n=>['inicio','grupos','roles','horario'].includes(n.route)),{route:'mas',label:'Más',icon:'grid'}]:nav;$('#'+where).innerHTML=items.map(n=>{const active=n.route===page||(n.route==='mas'&&['mas','asistencia','expulsiones','equipos','tareas','ajustes'].includes(page));return `<a href="#${n.route}" aria-label="${n.label}" class="${active?'active':''}" ${active?'aria-current="page"':''}>${ic(n.icon)}<span>${n.label}</span></a>`;}).join('');}
+  for(const where of ['desktop-nav','mobile-nav']){const items=where==='mobile-nav'?[...nav.filter(n=>['inicio','grupos','roles','horario'].includes(n.route)),{route:'mas',label:'Más',icon:'grid'}]:nav;$('#'+where).innerHTML=items.map(n=>{const active=n.route===page||(n.route==='mas'&&['mas','asistencia','expulsiones','equipos','teoricas','tareas','ajustes'].includes(page));return `<a href="#${n.route}" aria-label="${n.label}" class="${active?'active':''}" ${active?'aria-current="page"':''}>${ic(n.icon)}<span>${n.label}</span></a>`;}).join('');}
   $('#school-year').textContent = state.settings.year;
   $('#profile-label').innerHTML = `${esc(state.settings.name)}<small>Profesor de Educación Física</small>`;
   $('.avatar', $('.profile')).textContent = EF.initials(state.settings.name) || 'EF';
-  const screens = {inicio:renderHome, grupos:() => item ? renderGroup(decodeURIComponent(item)) : renderGroups(), horario:renderSchedule, roles:()=>EFRoles.render(), asistencia:()=>EFAttendance.render(), equipos:()=>EFTeams.render(), mas:renderMore, expulsiones:()=>EFExpulsions.render(), tareas:renderTasks, ajustes:renderSettings};
+  const screens = {inicio:renderHome, grupos:() => item ? renderGroup(decodeURIComponent(item)) : renderGroups(), horario:renderSchedule, roles:()=>EFRoles.render(), asistencia:()=>EFAttendance.render(), equipos:()=>EFTeams.render(), teoricas:()=>EFTheory.render(), mas:renderMore, expulsiones:()=>EFExpulsions.render(), tareas:renderTasks, ajustes:renderSettings};
   $('#main').innerHTML = (storageIssue ? `<div class="info-strip">${ic('info')}<span>${esc(storageIssue)} <a class="text-btn" href="#ajustes">Abrir ajustes</a></span></div>` : '') + (screens[page] || renderHome)();
   const nextRoster=$('.attendance-roster');if(rosterPosition&&nextRoster?.dataset.sessionKey===rosterPosition.key)nextRoster.scrollTop=rosterPosition.top;
+  const nextTheoryTable=$('.theory-table-scroll');if(theoryPosition&&nextTheoryTable?.dataset.theoryScroll===theoryPosition.key){nextTheoryTable.scrollLeft=theoryPosition.left;nextTheoryTable.scrollTop=theoryPosition.top;}
+  if(page==='teoricas')EFTheory.afterRender();
   $('#save-status').textContent = storageIssue ? 'Revisa los datos guardados' : pendingWrites?'Guardando…':'Guardado en este dispositivo';
 }
 function renderHome(){return EFHome.render();}
-function renderMore(){return heading('Más gestiones','Tus herramientas y preferencias.')+`<div class="classroom-more-grid">${[['asistencia','Asistencia','checkSquare'],['expulsiones','Expulsiones','file'],['equipos','Formar equipos','users'],['tareas','Mis tareas','checkSquare'],['ajustes','Ajustes y copias','settings']].map(([path,label,icon])=>`<a href="#${path}">${ic(icon)}${label}</a>`).join('')}</div>`;}
+function renderMore(){return heading('Más gestiones','Tus herramientas y preferencias.')+`<div class="classroom-more-grid">${[['asistencia','Asistencia','checkSquare'],['expulsiones','Expulsiones','file'],['equipos','Formar equipos','users'],['teoricas','Tareas teóricas','file'],['tareas','Mis tareas','checkSquare'],['ajustes','Ajustes y copias','settings']].map(([path,label,icon])=>`<a href="#${path}">${ic(icon)}${label}</a>`).join('')}</div>`;}
 function renderGroups() {
   const groups = state.groups.filter(g => EF.key(g.name).includes(EF.key(groupSearch)));
   return heading('Mis grupos', 'Cada grupo, su alumnado. Todo bien organizado.', btn('Crear grupo','new-group','plus')) +
@@ -7454,7 +7598,7 @@ function renderTasks() {
   return heading('Mis tareas','Anota, organiza y sigue con tu día.',btn('Nueva tarea','new-task','plus')) + `<div class="filter-tabs">${[['pending','Pendientes',state.tasks.filter(t=>!t.done).length],['done','Completadas',state.tasks.filter(t=>t.done).length],['all','Todas',state.tasks.length]].map(([value,label,count]) => `<button class="${taskFilter===value?'active':''}" data-action="task-filter" data-filter="${value}">${label}<span class="list-badge">${count}</span></button>`).join('')}</div>` + (tasks.length ? `<div class="panel task-list-full">${tasks.map(t => taskRow(t)).join('')}</div>` : `<div class="large-empty"><div class="empty-symbol">${ic('checkSquare')}</div><h2>${taskFilter==='done' ? 'Todavía no hay tareas completadas' : 'Todo en orden'}</h2><p>${taskFilter==='done' ? 'Al completar una tarea, aparecerá aquí.' : 'Preparar material, revisar una actividad, organizar una sesión… Apunta lo que necesites.'}</p>${btn('Añadir una tarea','new-task','plus')}</div>`);
 }
 function renderSettings() {
-  return heading('Mi espacio','Tus preferencias y una copia de lo importante.') + `<div class="settings-grid"><section class="settings-card"><h2>Tu perfil</h2><p>Personaliza el nombre y el curso de tu espacio.</p><form id="profile-form"><label class="form-field"><span>Tu nombre</span><input name="name" value="${esc(state.settings.name)}" required maxlength="100"></label><label class="form-field"><span>Curso académico</span><input name="year" value="${esc(state.settings.year)}" maxlength="30" required></label><button class="btn" type="submit">Guardar preferencias</button></form></section><section class="settings-card"><h2>Copias de seguridad</h2><p>Los datos se guardan en el navegador de este dispositivo. Exporta una copia para recuperarlos si cambias de móvil o borras los datos de Safari. Si vienes de la aplicación anterior, pulsa «Restaurar copia»: al cambiar de dirección web, los datos no se trasladan automáticamente.</p><div class="button-row">${btn('Exportar copia','export-backup','download')}${btn('Restaurar copia','restore-backup','upload','secondary')}</div><p>La copia incluye alumnado, horario, tareas, expulsiones, entregas, calendario, roles, calificaciones, equipos y asistencia.</p>${legacySaved?btn('Copia de la versión anterior','export-legacy','download','secondary'):''}${storageIssue && rawSaved ? `<div class="section-gap">${btn('Descargar datos de recuperación','raw-backup','download','secondary')}${btn('Reiniciar datos','reset-storage','trash','danger')}</div>` : ''}</section><section class="settings-card"><h2>En la pantalla de tu iPhone</h2><p>Abre este espacio en Safari para tenerlo a mano como una aplicación.</p><ol class="settings-instructions"><li>Toca el botón Compartir de Safari.</li><li>Elige «Añadir a pantalla de inicio».</li><li>Activa «Abrir como app web», si aparece, y toca «Añadir».</li></ol><p>Si ya tienes datos en Safari, exporta una copia antes de añadir la app. Si al abrirla no aparecen, restaura esa copia.</p></section><section class="settings-card"><h2>Tus listas de clase</h2><p>Descarga un Excel de ejemplo con las columnas Grupo, Nombre, Apellidos y Género (opcional). También puedes importar otros listados y elegir sus columnas.</p>${btn('Descargar plantilla Excel','excel-template','download','secondary')}<p>La importación añade alumnado. Los nombres repetidos dentro del mismo grupo se omiten y se indican en la vista previa.</p></section></div><p class="version-line">Mi aula · Educación Física · Versión 4.1 · Edición GitHub · Asistencia compacta y equipos de roles</p>`;
+  return heading('Mi espacio','Tus preferencias y una copia de lo importante.') + `<div class="settings-grid"><section class="settings-card"><h2>Tu perfil</h2><p>Personaliza el nombre y el curso de tu espacio.</p><form id="profile-form"><label class="form-field"><span>Tu nombre</span><input name="name" value="${esc(state.settings.name)}" required maxlength="100"></label><label class="form-field"><span>Curso académico</span><input name="year" value="${esc(state.settings.year)}" maxlength="30" required></label><button class="btn" type="submit">Guardar preferencias</button></form></section><section class="settings-card"><h2>Copias de seguridad</h2><p>Los datos se guardan en el navegador de este dispositivo. Exporta una copia para recuperarlos si cambias de móvil o borras los datos de Safari. Si vienes de la aplicación anterior, pulsa «Restaurar copia»: al cambiar de dirección web, los datos no se trasladan automáticamente.</p><div class="button-row">${btn('Exportar copia','export-backup','download')}${btn('Restaurar copia','restore-backup','upload','secondary')}</div><p>La copia incluye alumnado, horario, tareas, expulsiones, entregas, calendario, roles, calificaciones, equipos, asistencia y tareas teóricas con sus entregas y notas.</p>${legacySaved?btn('Copia de la versión anterior','export-legacy','download','secondary'):''}${storageIssue && rawSaved ? `<div class="section-gap">${btn('Descargar datos de recuperación','raw-backup','download','secondary')}${btn('Reiniciar datos','reset-storage','trash','danger')}</div>` : ''}</section><section class="settings-card"><h2>En la pantalla de tu iPhone</h2><p>Abre este espacio en Safari para tenerlo a mano como una aplicación.</p><ol class="settings-instructions"><li>Toca el botón Compartir de Safari.</li><li>Elige «Añadir a pantalla de inicio».</li><li>Activa «Abrir como app web», si aparece, y toca «Añadir».</li></ol><p>Si ya tienes datos en Safari, exporta una copia antes de añadir la app. Si al abrirla no aparecen, restaura esa copia.</p></section><section class="settings-card"><h2>Tus listas de clase</h2><p>Descarga un Excel de ejemplo con las columnas Grupo, Nombre, Apellidos y Género (opcional). También puedes importar otros listados y elegir sus columnas.</p>${btn('Descargar plantilla Excel','excel-template','download','secondary')}<p>La importación añade alumnado. Los nombres repetidos dentro del mismo grupo se omiten y se indican en la vista previa.</p></section></div><p class="version-line">Mi aula · Educación Física · Versión 4.2 · Edición GitHub · Tareas teóricas y seguimiento de entregas</p>`;
 }
 function showModal(title, body, footer, onSubmit, wide = false) {
   const dialog = $('#dialog'); dialogOrigin = document.activeElement;
@@ -7576,8 +7720,8 @@ async function loadBackup(file) {
   if(file.size>8*1024*1024) return notify('La copia debe ocupar menos de 8 MB.');
   try {
     const candidate=validateData(JSON.parse(await file.text()));
-    confirmModal('Restaurar copia de seguridad',`La copia contiene ${candidate.groups.length} grupos, ${candidate.groups.reduce((n,g)=>n+g.students.length,0)} alumnos/as, ${candidate.lessons.length} sesiones y ${candidate.expulsions.length} registros de expulsiones, ${candidate.roles.length} roles y ${candidate.teamSets.length} repartos. Sustituirá todos los datos actuales, incluidas las entregas, el calendario, los roles, las calificaciones y los equipos. Exporta antes una copia si quieres conservarlos.`,'Restaurar datos',()=>{
-      try {const bytes=JSON.stringify(candidate);persist(bytes);state=candidate;rawSaved=bytes;storageIssue='';EFExpulsions.clear();EFRoles.clear();EFTeams.clear();EFAttendance.clear();closeModal();render();notify('Copia restaurada.');}catch {modalError('No se ha podido guardar la copia en este dispositivo.');}
+    confirmModal('Restaurar copia de seguridad',`La copia contiene ${candidate.groups.length} grupos, ${candidate.groups.reduce((n,g)=>n+g.students.length,0)} alumnos/as, ${candidate.lessons.length} sesiones y ${candidate.expulsions.length} registros de expulsiones, ${candidate.roles.length} roles y ${candidate.teamSets.length} repartos, ${candidate.theoryTasks.length} tareas teóricas y ${candidate.theoryRecords.length} registros de entrega o nota. Sustituirá todos los datos actuales, incluidas las entregas, el calendario, los roles, las calificaciones, los equipos y las tareas teóricas. Exporta antes una copia si quieres conservarlos.`,'Restaurar datos',()=>{
+      try {const bytes=JSON.stringify(candidate);persist(bytes);state=candidate;rawSaved=bytes;storageIssue='';EFExpulsions.clear();EFRoles.clear();EFTeams.clear();EFAttendance.clear();EFTheory.clear();closeModal();render();notify('Copia restaurada.');}catch {modalError('No se ha podido guardar la copia en este dispositivo.');}
     });
   } catch(error) {notify('No se ha podido restaurar: '+error.message);}
 }
@@ -7587,7 +7731,7 @@ document.addEventListener('click',event=>{
   const el=event.target.closest('[data-action]');if(!el)return;
   const a=el.dataset.action,id=el.dataset.id;
   if(el.closest('form') && el.type!=='submit')event.preventDefault();
-  if(EFPoster.handleAction(a,el,event)||EFAttendance.handleAction(a,el,event)||EFRoles.handleAction(a,el,event)||EFTeams.handleAction(a,el,event)||EFExpulsions.handleAction(a,el,event))return;
+  if(EFTheory.handleAction(a,el,event)||EFPoster.handleAction(a,el,event)||EFAttendance.handleAction(a,el,event)||EFRoles.handleAction(a,el,event)||EFTeams.handleAction(a,el,event)||EFExpulsions.handleAction(a,el,event))return;
   switch(a){
     case 'settings':location.hash='ajustes';break;
     case 'new-group':groupModal();break;
@@ -7613,7 +7757,7 @@ document.addEventListener('click',event=>{
     case 'export-legacy':download(legacySaved,'Mi_aula_EF_version_anterior.json','application/json');break;
     case 'restore-backup':$('#backup-file').value='';$('#backup-file').click();break;
     case 'raw-backup':download(rawSaved,'Mi_aula_EF_recuperacion.json','application/json');break;
-    case 'reset-storage':confirmModal('Reiniciar datos','Se eliminarán los datos guardados. Descarga antes los datos de recuperación para conservarlos.','Reiniciar',()=>{try{EFStorage.clear();localStorage.removeItem(STORAGE);localStorage.removeItem(PREVIOUS_STORAGE);localStorage.removeItem(OLDER_STORAGE);localStorage.removeItem(LEGACY_STORAGE);legacySaved='';storageIssue='';rawSaved='';state=EF.empty();EFExpulsions.clear();EFRoles.clear();EFTeams.clear();EFAttendance.clear();closeModal();render();notify('Espacio reiniciado.');}catch{modalError('No se ha podido acceder al almacenamiento.');}});break;
+    case 'reset-storage':confirmModal('Reiniciar datos','Se eliminarán los datos guardados. Descarga antes los datos de recuperación para conservarlos.','Reiniciar',()=>{try{EFStorage.clear();localStorage.removeItem(STORAGE);localStorage.removeItem(PREVIOUS_STORAGE);localStorage.removeItem(OLDER_STORAGE);localStorage.removeItem(LEGACY_STORAGE);legacySaved='';storageIssue='';rawSaved='';state=EF.empty();EFExpulsions.clear();EFRoles.clear();EFTeams.clear();EFAttendance.clear();EFTheory.clear();closeModal();render();notify('Espacio reiniciado.');}catch{modalError('No se ha podido acceder al almacenamiento.');}});break;
   }
 });
 document.addEventListener('submit',event=>{
@@ -7622,13 +7766,13 @@ document.addEventListener('submit',event=>{
   if(event.target.id==='profile-form'){event.preventDefault();const fd=new FormData(event.target),name=EF.clean(fd.get('name')),year=EF.clean(fd.get('year'));if(name&&year)commit(s=>{s.settings={name,year};},'Preferencias guardadas.');}
 });
 document.addEventListener('input',event=>{
-  if(EFAttendance.handleInput(event)||EFTeams.handleInput(event)||EFExpulsions.handleInput(event))return;
+  if(EFTheory.handleInput(event)||EFAttendance.handleInput(event)||EFTeams.handleInput(event)||EFExpulsions.handleInput(event))return;
   if(event.target.id==='import-fallback'&&importer){const position=event.target.selectionStart;importer.mapping.fallback=event.target.value;renderImport();const field=$('#import-fallback');field.focus();try{field.setSelectionRange(position,position);}catch{}return;}
   const id=event.target.id;
   if(id==='group-search'||id==='student-search') {const pos=event.target.selectionStart;if(id==='group-search')groupSearch=event.target.value;else studentSearch=event.target.value;render();const input=$('#'+id);input.focus();try{input.setSelectionRange(pos,pos);}catch{}}
 });
 document.addEventListener('change',event=>{
-  if(EFAttendance.handleChange(event)||EFRoles.handleChange(event)||EFTeams.handleChange(event)||EFExpulsions.handleChange(event))return;
+  if(EFTheory.handleChange(event)||EFAttendance.handleChange(event)||EFRoles.handleChange(event)||EFTeams.handleChange(event)||EFExpulsions.handleChange(event))return;
   const el=event.target;
   if(el.id==='excel-file')loadExcel(el.files[0]);
   if(el.id==='backup-file')loadBackup(el.files[0]);
@@ -7644,10 +7788,10 @@ $('#dialog').addEventListener('cancel',()=>{currentModal=null;importer=null;});
 $('#dialog').addEventListener('close',()=>{if(dialogOrigin?.isConnected)dialogOrigin.focus();});
 window.addEventListener('hashchange',()=>{groupSearch='';studentSearch='';render();window.scrollTo({top:0});});
 window.addEventListener('storage',event=>{if(event.key!==STORAGE)return;try{const raw=EFStorage.unpack(event.newValue)?.raw||'';if(raw===rawSaved)return;state=raw?validateData(JSON.parse(raw)):EF.empty();rawSaved=raw;storageIssue='';render();notify('Datos actualizados desde otra pestaña.');}catch{notify('No se han podido leer los cambios de otra pestaña.');}});
-EFStorage.subscribe(raw=>{if(raw===rawSaved)return;try{state=validateData(JSON.parse(raw));rawSaved=raw;EFRoles.clear();EFAttendance.clear();EFTeams.clear();render();notify('Datos actualizados desde otra pestaña.');}catch{notify('No se han podido leer los cambios de otra pestaña.');}});
+EFStorage.subscribe(raw=>{if(raw===rawSaved)return;try{state=validateData(JSON.parse(raw));rawSaved=raw;EFRoles.clear();EFAttendance.clear();EFTheory.clear();EFTeams.clear();render();notify('Datos actualizados desde otra pestaña.');}catch{notify('No se han podido leer los cambios de otra pestaña.');}});
 for(const placeholder of document.querySelectorAll('[data-icon]'))placeholder.outerHTML=ic(placeholder.dataset.icon);
 const moduleHost={getState:()=>state,commit,esc,ic,btn,heading,notify,refresh:render,showModal,closeModal,modalCancel,modalSubmit,modalError,confirmModal,download,today,shortDate,taskRow,emptyBlock,openRoles:(...args)=>EFRoles.openGroup(...args),openTeams:(...args)=>EFTeams.openGroup(...args)};
-EFExpulsions.init(moduleHost);EFTeams.init(moduleHost);EFRoles.init(moduleHost);EFAttendance.init(moduleHost);EFHome.init(moduleHost);
+EFExpulsions.init(moduleHost);EFTeams.init(moduleHost);EFRoles.init(moduleHost);EFAttendance.init(moduleHost);EFTheory.init(moduleHost);EFHome.init(moduleHost);
 render();
 
 })();
